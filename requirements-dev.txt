@@ -1,3 +1,0 @@
--r requirements.txt
--r requirements-research.txt
-httpx==0.28.1
