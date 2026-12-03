@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+backend/database/kisanmitra.db
+backend/database/kisanmitra.db-shm
+backend/database/kisanmitra.db-wal
+.DS_Store
+Thumbs.db
+.vscode/
