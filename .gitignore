@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Runtime database (created by backend/api.py)
+backend/database/kisanmitra.db
+backend/database/*.sqlite
+backend/database/*.sqlite3
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/

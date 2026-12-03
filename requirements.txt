@@ -1,0 +1,13 @@
+streamlit
+altair
+joblib
+pandas
+numpy
+scikit-learn
+lightgbm
+fastapi
+uvicorn
+pydantic
+email-validator
+python-multipart
+requests
