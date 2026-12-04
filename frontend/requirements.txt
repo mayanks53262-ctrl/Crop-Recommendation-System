@@ -1,7 +1,0 @@
-streamlit
-altair
-joblib
-pandas
-numpy
-scikit-learn
-lightgbm
