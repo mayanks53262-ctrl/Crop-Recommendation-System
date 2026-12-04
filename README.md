@@ -1,4 +1,4 @@
-# KisanMitra
+# KisanGrid
 
 KisanMitra is organized into three team-owned areas while preserving the existing Streamlit application, FastAPI authentication API, datasets, and trained models.
 
